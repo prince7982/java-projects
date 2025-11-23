@@ -1,0 +1,10 @@
+CREATE TABLE cbse_students (
+    student_id VARCHAR2(20),
+    student_name VARCHAR2(100),
+    computer NUMBER(3),
+    english NUMBER(3),
+    science NUMBER(3),
+    math NUMBER(3),
+    art NUMBER(3),
+    hindi NUMBER(3)
+);
